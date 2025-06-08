@@ -1,5 +1,13 @@
 Welcome to the onlyoffice-php-stack wiki!
 
+# INTEGRAÇÃO DE APP PHP COM ONLYOFFICE
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![ONLYOFFICE](https://img.shields.io/badge/ONLYOFFICE-FF6F3D?style=for-the-badge&logo=onlyoffice&logoColor=white)
+
+### Este projeto implementa uma integração entre uma aplicação PHP e o ONLYOFFICE Document Server utilizando Docker Compose. Ele serve como um guia prático e uma base funcional para integrar a suíte de editores ONLYOFFICE em qualquer aplicação PHP, resolvendo os desafios mais comuns de rede, segurança e callbacks.
+
 # Arquitetura e Fluxo de Trabalho
 
 O fluxo de trabalho da integração ocorre da seguinte forma:
